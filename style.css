@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Registration Page Styling */
+#registration-page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+form {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 400px;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 12px 0;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+
+input:valid {
+    border-color: #2ecc71;
+}
+
+input:valid:hover {
+    border-color: #27ae60; 
+    box-shadow: 0 0 10px rgba(46, 204, 113, 0.2);
+}
+
+input:invalid:not(:placeholder-shown) {
+    border-color: #e74c3c;
+}
+
+input:invalid:not(:placeholder-shown):hover {
+    border-color: #c0392b;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #d35400;
+}
+
+#quotes-page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.quote-card {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 600px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    border-top: 5px solid #e67e22;
+}
+
+#quote-display {
+    font-size: 1.6rem;
+    font-style: italic;
+    color: #444;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+#author-display {
+    color: #e67e22;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+#get-quote-btn {
+    background-color: #d47421ef;
+
+}
+
+#get-quote-btn:hover {
+    background-color: #2c3e50;
+}

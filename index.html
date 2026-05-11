@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration & Quotes</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div id="registration-page">
+        <form id="regForm">
+            <h2>Registration</h2>
+            <input type="text" placeholder="Username" pattern="^[A-Za-z0-9]{3,15}$" required>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password (8+ chars, Upper, Lower, Num)" 
+                   pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[a-zA-Z\d]{8,}$" required>
+            <input type="tel" placeholder="Mobile (01XXXXXXXX)" pattern="^01[0-9]{9}$" required>
+            <input type="date" required>
+            <button type="submit">Sign Up</button>
+        </form>
+    </div>
+
+    <div id="quotes-page" class="hidden">
+        <div class="quote-card">
+            <h1>Daily Inspiration</h1>
+            <p id="quote-display">Click the button to load wisdom...</p>
+            <h3 id="author-display"></h3>
+            <button id="get-quote-btn">Get New Quote</button>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
